@@ -1,13 +1,12 @@
-# Sitio de Abraham González Montaño
+# Abraham González Montaño — sitio v2
 
-## Publicación en GitHub Pages
+## Cómo actualizar el sitio existente
 
-1. Crea una cuenta en GitHub con el nombre `abrahamgonzalezm`.
-2. Crea un repositorio público llamado exactamente `abrahamgonzalezm.github.io`.
-3. Sube todos los archivos y carpetas contenidos en este paquete.
-4. En GitHub, entra a Settings > Pages.
-5. Selecciona la rama `main` y la carpeta raíz `/`.
-6. Guarda. El sitio debería publicarse en:
-   https://abrahamgonzalezm.github.io
+1. Descomprime este archivo.
+2. En el repositorio `abrahamgonzalezm.github.io`, pulsa **Add file → Upload files**.
+3. Arrastra todos los archivos y carpetas de esta versión.
+4. GitHub mostrará archivos nuevos y archivos que serán sustituidos.
+5. Al final, pulsa **Commit changes**.
+6. Espera entre uno y cinco minutos y recarga el sitio.
 
-No compartas contraseñas ni credenciales.
+La estructura correcta debe mostrar `index.html` y `styles.css` directamente en la raíz.
