@@ -1,12 +1,14 @@
-# Abraham González Montaño — sitio v2
+# Abraham González Montaño — sitio v3
 
-## Cómo actualizar el sitio existente
+Esta versión corrige y amplía la información académica y profesional con base en el CV 2026.
+
+## Actualización en GitHub
 
 1. Descomprime este archivo.
-2. En el repositorio `abrahamgonzalezm.github.io`, pulsa **Add file → Upload files**.
-3. Arrastra todos los archivos y carpetas de esta versión.
-4. GitHub mostrará archivos nuevos y archivos que serán sustituidos.
-5. Al final, pulsa **Commit changes**.
+2. Entra al repositorio `abrahamgonzalezm.github.io`.
+3. Pulsa **Add file → Upload files**.
+4. Arrastra todos los archivos y carpetas de esta versión.
+5. Pulsa **Commit changes**.
 6. Espera entre uno y cinco minutos y recarga el sitio.
 
-La estructura correcta debe mostrar `index.html` y `styles.css` directamente en la raíz.
+No es necesario volver a configurar GitHub Pages.
