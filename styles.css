@@ -19,3 +19,10 @@ section{max-width:var(--max);margin:auto;padding:72px 24px;border-top:1px solid 
 
 /* Carátulas cyberpunk optimizadas; respaldo editorial si falta un archivo */
 .cover-artwork{position:relative;width:100%;min-width:0;aspect-ratio:3/4;isolation:isolate;border-radius:3px;overflow:hidden;box-shadow:3px 5px 12px #24231f28}.cover-artwork .editorial-cover{width:100%;height:100%;aspect-ratio:auto;box-shadow:none}.cover-artwork .cyber-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#171720;display:block;opacity:0;z-index:1}.cover-artwork .cyber-cover.cover-ready{opacity:1}.cover-artwork .cyber-cover[hidden]{display:none}.catalog-v3 .publication-v3{grid-template-columns:180px minmax(0,1fr);gap:28px}.home-v3 .recent-v2 .card{grid-template-columns:155px minmax(0,1fr);gap:24px}@media(max-width:600px){.catalog-v3 .publication-v3,.home-v3 .recent-v2 .card{grid-template-columns:112px minmax(0,1fr);gap:16px}}@media(max-width:350px){.catalog-v3 .publication-v3,.home-v3 .recent-v2 .card{grid-template-columns:90px minmax(0,1fr);gap:12px}}
+
+/* Colección académica: paletas individuales, sin neones. */
+.cover-artwork .cyber-cover[src*="/nacimiento-algoritmitariado.webp"]{filter:hue-rotate(165deg) saturate(.65)}
+.cover-artwork .cyber-cover[src*="/maquinas-producen-realidad.webp"]{filter:sepia(.85) saturate(.72)}
+.cover-artwork .cyber-cover[src*="/maquinas-suenan.webp"]{filter:hue-rotate(292deg) saturate(.62)}
+.cover-artwork .cyber-cover[src*="/axiomatica-algoritmica.webp"]{filter:grayscale(.88) sepia(.1)}
+.cover-artwork:has(.cover-data),.cover-artwork:has(.cover-device){aspect-ratio:2/3}
