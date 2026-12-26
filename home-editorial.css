@@ -55,7 +55,7 @@
 .edition-profiles a {text-decoration:none}
 .edition-profiles a:hover {color:var(--red);text-decoration:underline}
 .edition-portrait {margin:0;min-width:0;position:relative}
-.edition-portrait img {width:100%;aspect-ratio:1.04;object-fit:cover;object-position:58% center;display:block;background:#282522;filter:saturate(.78);border:1px solid #39342e}
+.edition-portrait img {width:100%;height:auto;aspect-ratio:1.04;object-fit:cover;object-position:58% center;display:block;background:#282522;filter:saturate(.78);border:1px solid #39342e}
 .edition-portrait figcaption {border:0;padding:9px 0 0;font-size:.73rem;color:var(--subtle)}
 .editorial-home .edition-research {background:var(--charcoal);color:var(--paper);padding:38px 42px 29px}
 .edition-research .edition-eyebrow {color:#dcb5a4}
