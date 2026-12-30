@@ -1,0 +1,98 @@
+/* Palette scoped to El subsuelo digital: charcoal, paper and warm neutrals. */
+.editorial-home .edition-subsurface {
+  background:#252421;
+  color:#f8f3e9;
+}
+.editorial-home .edition-subsurface h2,
+.editorial-home .edition-subsurface .edition-subsurface-quote p {
+  color:#f8f3e9;
+}
+.editorial-home .edition-subsurface .edition-eyebrow,
+.editorial-home .edition-subsurface h2 span {
+  color:#dcc7a3;
+}
+.editorial-home .edition-subsurface .edition-subsurface-content > p {
+  color:#e1dbcf;
+}
+.editorial-home .edition-subsurface .edition-link {
+  color:#f8f3e9;
+}
+.editorial-home .edition-subsurface .edition-link:hover,
+.editorial-home .edition-subsurface .edition-link:focus-visible {
+  color:#dcc7a3;
+}
+.editorial-home .edition-subsurface .edition-subsurface-quote {
+  border-color:#817a6e;
+}
+.editorial-home .edition-subsurface a:focus-visible {
+  outline-color:#dcc7a3;
+}
+
+/* Interior and individual editorial notes. */
+.theme-subsurface .interior-main .subsuelo-masthead.ink-panel,
+.subsuelo-note .interior-main .reading-masthead.ink-panel {
+  background:#252421;
+  color:#f8f3e9;
+}
+.theme-subsurface .interior-main .subsuelo-masthead.ink-panel h1,
+.subsuelo-note .interior-main .reading-masthead.ink-panel h1 {
+  color:#f8f3e9;
+}
+.theme-subsurface .interior-main .subsuelo-masthead.ink-panel .question,
+.subsuelo-note .interior-main .reading-masthead.ink-panel .subtitle {
+  color:#e1dbcf;
+}
+.theme-subsurface .interior-main .subsuelo-masthead.ink-panel .kicker,
+.subsuelo-note .interior-main .reading-masthead.ink-panel :is(.kicker,.back) {
+  color:#dcc7a3;
+}
+
+/* Use an alternating light/dark reading grid with explicit text colours. */
+.theme-subsurface .interior-main .research-grid article {
+  background:#ebe6db;
+  border-color:#968264;
+  color:#252421;
+}
+.theme-subsurface .interior-main .research-grid article h3 {
+  color:#252421;
+}
+.theme-subsurface .interior-main .research-grid article p {
+  color:#514c43;
+}
+.theme-subsurface .interior-main .research-grid article a {
+  color:#58462f;
+}
+.theme-subsurface .interior-main .research-grid article ul {
+  border-color:#b9afa0;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) {
+  background:#252421;
+  border-color:#dcc7a3;
+  color:#f8f3e9;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) h3 {
+  color:#f8f3e9;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) p {
+  color:#e1dbcf;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) a {
+  color:#dcc7a3;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) ul {
+  border-color:#817a6e;
+}
+.theme-subsurface .interior-main .research-grid article:nth-child(2) a:focus-visible,
+.subsuelo-note .interior-main .reading-masthead a:focus-visible {
+  outline-color:#dcc7a3;
+}
+.theme-subsurface .interior-main .research-grid article a:hover {
+  text-decoration:underline;
+}
+.theme-subsurface .interior-main #subsuelo .list-item {
+  border-color:#c8bdab;
+}
+.theme-subsurface .interior-main #subsuelo .list-item h3 a,
+.theme-subsurface .interior-main #subsuelo .list-item .text-link {
+  color:#58462f;
+}
