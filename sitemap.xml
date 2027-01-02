@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.abrahamgonzalezmontano.com/</loc></url>
+  <url><loc>https://www.abrahamgonzalezmontano.com/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/conceptos/dataismo.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/conceptos/algoritmitariado.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/conceptos/clase-algoritmica.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -13,7 +13,7 @@
   <url><loc>https://www.abrahamgonzalezmontano.com/articulos/chatgpt-dispositivo-digital.pdf</loc></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/articulos/axiomatica-capitalista-algoritmica.pdf</loc></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/articulos/rebelion-maquinas-democracia.pdf</loc></url>
-  <url><loc>https://www.abrahamgonzalezmontano.com/investigacion.html</loc></url>
+  <url><loc>https://www.abrahamgonzalezmontano.com/investigacion.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/publicaciones.html</loc></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/conceptos.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/subsuelo-digital.html</loc></url>
@@ -31,7 +31,7 @@
   <url><loc>https://www.abrahamgonzalezmontano.com/articulos/axiomatica-algoritmica.html</loc></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/articulos/rebelion-maquinas.html</loc></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/conceptos/fuerza-productiva-sintetica.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://www.abrahamgonzalezmontano.com/dataismo.html</loc></url>
+  <url><loc>https://www.abrahamgonzalezmontano.com/dataismo.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/en/concepts.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/en/concepts/dataism.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/en/concepts/algorithmitariat.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -44,4 +44,5 @@
   <url><loc>https://www.abrahamgonzalezmontano.com/en/concepts/algorithmic-suggestion.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/en/concepts/critique-of-technofeudalism.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.abrahamgonzalezmontano.com/en/readings/algorithmitariat-and-cognitariat.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://www.abrahamgonzalezmontano.com/en/research.html</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
